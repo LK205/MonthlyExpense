@@ -1,0 +1,7 @@
+{
+  "ServerName": "DESKTOP-BI9UR5V\\MSSQLSERVER01",
+  "DatabaseName": "MonthlyExpense",
+  "UserName": "sa",
+  "Password": "Leminhkhoi2003",
+  "Extra": "TrustServerCertificate=True"
+}
